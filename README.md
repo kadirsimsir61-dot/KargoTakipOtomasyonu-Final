@@ -63,6 +63,10 @@ MSSQL + C# WinForms (.NET Framework 4.8) ile geliştirilmiş, tek ekranlı ve su
   - Sürüm bilgisi `3.0.0.0` olarak güncellendi (`AssemblyInfo.cs`, `KargoTakip.csproj`).
 
 ## Ekran Görüntüleri
+<img width="1919" height="1050" alt="image" src="https://github.com/user-attachments/assets/4a807a56-7e89-4b2c-8671-e730d1d50948" />
+<img width="1917" height="1052" alt="image" src="https://github.com/user-attachments/assets/7bb2eb47-b4d3-4369-8a8c-8a11178755ff" />
+<img width="1916" height="1051" alt="image" src="https://github.com/user-attachments/assets/7efaddc8-d022-49c5-9ce0-02a25674ad12" />
+<img width="1919" height="1054" alt="image" src="https://github.com/user-attachments/assets/3de9bdc8-8b23-4407-baba-bdf733d78614" />
 ## Proje Yapısı
 ```
 KargoTakip/
