@@ -63,13 +63,6 @@ MSSQL + C# WinForms (.NET Framework 4.8) ile geliştirilmiş, tek ekranlı ve su
   - Sürüm bilgisi `3.0.0.0` olarak güncellendi (`AssemblyInfo.cs`, `KargoTakip.csproj`).
 
 ## Ekran Görüntüleri
-
-![Kargo Takip Otomasyonu görsel 1](docs/gorsel-1.png)
-
-![Kargo Takip Otomasyonu görsel 2](docs/gorsel-2.png)
-
-![Kargo Takip Otomasyonu görsel 3](docs/gorsel-3.png)
-
 ## Proje Yapısı
 ```
 KargoTakip/
