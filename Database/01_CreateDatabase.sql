@@ -1,0 +1,8 @@
+﻿IF DB_ID(N'KargoTakipDB') IS NULL
+BEGIN
+    CREATE DATABASE KargoTakipDB;
+END
+GO
+
+USE KargoTakipDB;
+GO
